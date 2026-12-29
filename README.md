@@ -6,9 +6,9 @@
 
 *Mobile, web and AI-agent systems, shipped from idea to production.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hassanprodeveloper-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassanprodeveloper)
-[![Portfolio](https://img.shields.io/badge/Portfolio-hassanprodeveloper.com-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hassanprodeveloper.com)
-[![Email](https://img.shields.io/badge/Email-hassanprodeveloper%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanprodeveloper@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hassanaibuilds-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassanaibuilds)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hassanaibuilds.com-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hassanaibuilds.com)
+[![Email](https://img.shields.io/badge/Email-hassanaibuilds%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanaibuilds@gmail.com)
 
 </div>
 
@@ -105,7 +105,7 @@ timeline
 
 ## Featured Projects
 
-### 🕌 [Quran AI App (AI-Powered Reading & Prayer Tracking)](https://hassanprodeveloper.com/projects/quran-ai)
+### 🕌 [Quran AI App (AI-Powered Reading & Prayer Tracking)](https://hassanaibuilds.com/projects/quran-ai)
 **Role: Lead MERN Stack & React Native Developer** | *Aug 2025 - Present*
 
 - Architected a cross-platform Quranic platform with a MERN-based backend and a React Native (Expo) app.
@@ -117,7 +117,7 @@ timeline
 
 ---
 
-### [MatesLive & MShop (Social & E-commerce Ecosystem)](https://hassanprodeveloper.com/projects/mate-ecosystem)
+### [MatesLive & MShop (Social & E-commerce Ecosystem)](https://hassanaibuilds.com/projects/mate-ecosystem)
 **Role: Lead Frontend Engineer** | *Sep 2024 - Sep 2025*
 
 A complete suite of web portals for social networking and e-commerce.
@@ -133,7 +133,7 @@ A complete suite of web portals for social networking and e-commerce.
 
 ---
 
-### 🔐 [Astra Chat (Decentralized Messaging Platform)](https://hassanprodeveloper.com/projects/astra-chat)
+### 🔐 [Astra Chat (Decentralized Messaging Platform)](https://hassanaibuilds.com/projects/astra-chat)
 **Role: Solo Lead Engineer** | *4-week delivery*
 
 End-to-end encrypted messaging built on the Matrix protocol — with **zero custom backend**.
@@ -148,7 +148,7 @@ End-to-end encrypted messaging built on the Matrix protocol — with **zero cust
 
 ---
 
-### [Nemrah Ahmad LMS](https://hassanprodeveloper.com/projects/nemrah-ahmad-lms)
+### [Nemrah Ahmad LMS](https://hassanaibuilds.com/projects/nemrah-ahmad-lms)
 **Learning Management System** | *Code Aesthetics (Feb 2024 - Sep 2024)*
 
 A comprehensive, IP-protected LMS with synchronized audio-text reading. [📱 App Store](https://apps.apple.com/pk/app/nemrah-ahmad/id6504430475)
@@ -163,7 +163,7 @@ A comprehensive, IP-protected LMS with synchronized audio-text reading. [📱 Ap
 
 ---
 
-### [Scholar Den Platform](https://hassanprodeveloper.com/projects/scholarden-ecosystem)
+### [Scholar Den Platform](https://hassanaibuilds.com/projects/scholarden-ecosystem)
 **EdTech Platform** | *Scholar Den (Mar 2022 - Feb 2024)*
 
 GRE preparation platform with secure international payments and academic resources.
@@ -172,9 +172,9 @@ GRE preparation platform with secure international payments and academic resourc
 
 ---
 
-### 🛠️ [React Mail Builder](https://hassanprodeveloper.com/projects/react-mail-builder) · *Open Source*
+### 🛠️ [React Mail Builder](https://hassanaibuilds.com/projects/react-mail-builder) · *Open Source*
 **Drag-and-drop email template builder** with clean HTML export and responsive previews.
-[Live Demo](https://react-mail-builder.vercel.app/) · [GitHub](https://github.com/hassanprodeveloper/react-mail-builder)
+[Live Demo](https://react-mail-builder.vercel.app/) · [GitHub](https://github.com/hassanaibuilds/react-mail-builder)
 
 **Tech:** React, TypeScript, TailwindCSS
 
@@ -184,11 +184,11 @@ GRE preparation platform with secure international payments and academic resourc
 
 <div align="center">
 
-![Hassan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hassanprodeveloper&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9)
+![Hassan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hassanaibuilds&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hassanprodeveloper&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hassanaibuilds&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hassanprodeveloper&theme=react&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=C9D1D9)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hassanaibuilds&theme=react&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=C9D1D9)
 
 </div>
 
@@ -230,10 +230,10 @@ const hassanSkills = {
 
 I'm always interested in collaborating on innovative projects and discussing new opportunities!
 
-- 💼 **Portfolio:** [hassanprodeveloper.com](https://hassanprodeveloper.com)
-- 💌 **Email:** [hassanprodeveloper@gmail.com](mailto:hassanprodeveloper@gmail.com)
+- 💼 **Portfolio:** [hassanaibuilds.com](https://hassanaibuilds.com)
+- 💌 **Email:** [hassanaibuilds@gmail.com](mailto:hassanaibuilds@gmail.com)
 - 💬 **WhatsApp:** [+92 339 3700010](https://wa.me/923393700010)
-- 🔗 **LinkedIn:** [linkedin.com/in/hassanprodeveloper](https://linkedin.com/in/hassanprodeveloper)
+- 🔗 **LinkedIn:** [linkedin.com/in/hassanaibuilds](https://linkedin.com/in/hassanaibuilds)
 
 ---
 
@@ -241,8 +241,8 @@ I'm always interested in collaborating on innovative projects and discussing new
 
 ### *"Clean code, thoughtful design, and continuous learning drive everything I do."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=hassanprodeveloper&color=58A6FF&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=hassanaibuilds&color=58A6FF&style=for-the-badge)
 
-**From [hassanprodeveloper](https://github.com/hassanprodeveloper)**
+**From [hassanaibuilds](https://github.com/hassanaibuilds)**
 
 </div>
