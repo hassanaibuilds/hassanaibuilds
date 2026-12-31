@@ -40,87 +40,40 @@ const profile = await response.json();
 const { contact, site } = profile;
 
 const link = (label, url) => `[${label}](${url})`;
-const firstSentence = (text) => text.split(/(?<=\.)\s+(?=[A-Z])/)[0];
+const sentences = (text, count) =>
+  text.split(/(?<=\.)\s+(?=[A-Z])/).slice(0, count).join(' ');
+const firstSentence = (text) => sentences(text, 1);
 const badge = (label, color, logo, logoColor) =>
-  `![${label}](https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=for-the-badge&logo=${logo}&logoColor=${logoColor})`;
+  `![${label}](https://img.shields.io/badge/${encodeURIComponent(label)}-${color}?style=flat-square&logo=${logo}&logoColor=${logoColor})`;
 
 const projects = FEATURED.map(([slug, emoji]) => {
   const p = profile.projects.find((project) => project.url.endsWith(`/${slug}`));
   if (!p) throw new Error(`The feed has no project "${slug}"`);
-  const links = [
-    link('Case study', p.url),
-    p.live && link('Live', p.live),
-    p.github && link('GitHub', p.github),
-  ].filter(Boolean);
-  return `### ${emoji} ${link(p.name, p.url)}
-**${p.role}** | *${p.timeline}*
-
-${firstSentence(p.summary)}
-
-**Tech:** ${p.technologies.slice(0, 6).join(', ')} · ${links.join(' · ')}`;
-});
-
-// Oldest first, by the year each job started.
-const jobs = profile.experience.toReversed().map((job) => {
-  const year = job.period.match(/\d{4}/)?.[0];
-  if (!year) throw new Error(`No start year in "${job.period}"`);
-  return `    ${year} : ${job.role} @ ${job.company}`;
+  const code = p.github ? ` (${link('code', p.github)})` : '';
+  return `- ${emoji} **${link(p.name, p.url)}**${code} - ${firstSentence(p.summary)}`;
 });
 
 const readme = `<!-- Generated from ${FEED} by scripts/build-readme.mjs. Edits made here are overwritten. -->
 
-<div align="center">
+# Hi, I'm ${profile.name} 👋
 
-# 👋 ${profile.name}
+📍 **${profile.location}** | 💻 **${profile.title}** | 🚀 **${profile.yearsOfExperience} years shipping**
 
-### ${profile.title} | React Native | Next.js | MCP
-
-[${badge('Portfolio', 'FF5722', 'google-chrome', 'white')}](${site})
-[${badge('LinkedIn', '0077B5', 'linkedin', 'white')}](${contact.linkedin})
-[${badge('Email', 'D14836', 'gmail', 'white')}](mailto:${contact.email})
-
-</div>
-
----
-
-## About Me
-
-${profile.about}
-
-**Open to:** ${profile.openTo.join(', ').toLowerCase()} work.
-
----
-
-## Professional Journey
-
-\`\`\`mermaid
-timeline
-    title Career Timeline
-${jobs.join('\n')}
-\`\`\`
-
----
-
-## Tech Stack
+${sentences(profile.about, 2)}
 
 ${STACK.map((item) => badge(...item)).join('\n')}
 
----
-
 ## Featured Projects
 
-${projects.join('\n\n')}
+${projects.join('\n')}
 
-**${link('See all projects and case studies on my portfolio →', `${site}/projects`)}**
-
----
+👉 **Case studies, experience and writing: ${link(new URL(site).host, site)}**
 
 ## Let's Connect
 
-- 💼 **Portfolio:** ${link(new URL(site).host, site)}
-- 💌 **Email:** ${link(contact.email, `mailto:${contact.email}`)}
-- 💬 **WhatsApp:** [+92 339 3700010](https://wa.me/923393700010)
-- 🔗 **LinkedIn:** ${link('linkedin.com/in/hassanaibuilds', contact.linkedin)}
+💼 ${link('Portfolio', site)} · 💌 ${link('Email', `mailto:${contact.email}`)} · 🔗 ${link('LinkedIn', contact.linkedin)} · 💬 ${link('WhatsApp', 'https://wa.me/923393700010')}
+
+Open to ${profile.openTo.join(', ').toLowerCase()} work.
 `;
 
 // Stop instead of publishing a broken README if the feed changes shape.
