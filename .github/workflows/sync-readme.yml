@@ -1,0 +1,29 @@
+name: Sync README with portfolio
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/sync-readme.yml']
+
+permissions:
+  contents: write
+
+concurrency: sync-readme
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/build-readme.mjs
+      - name: Commit if the portfolio changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: sync README with portfolio' README.md
+          git push
