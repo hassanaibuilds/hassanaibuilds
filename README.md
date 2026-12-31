@@ -1,248 +1,126 @@
-<div align="center">
+<!-- Generated from https://hassanaibuilds.com/profile.json by scripts/build-readme.mjs. Edits made here are overwritten. -->
 
-# 👋 Muhammad Hassan
+# Muhammad Hassan
 
-### I build and ship AI-powered products end to end — React Native | Next.js | MCP
+**Senior Full-Stack Engineer** · Lahore, Pakistan · Open to full-time, contract, remote work
 
-*Mobile, web and AI-agent systems, shipped from idea to production.*
+I’m a senior full-stack engineer with 6+ years of building and shipping web, mobile, desktop and AI products and CLIs. I take AI products from prototype to production, and I check billing, security and background jobs before I add features. I use AI agents to move fast, but I review the plan before they run and check the result afterwards.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hassanaibuilds-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassanaibuilds)
-[![Portfolio](https://img.shields.io/badge/Portfolio-hassanaibuilds.com-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hassanaibuilds.com)
-[![Email](https://img.shields.io/badge/Email-hassanaibuilds%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanaibuilds@gmail.com)
+[Portfolio](https://hassanaibuilds.com) · [Resume](https://hassanaibuilds.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/hassanaibuilds) · [Email](mailto:hassanaibuilds@gmail.com)
 
-</div>
+## What I can help with
 
----
+**Your AI-built prototype has to reach production**<br>
+I took over Creative Flows, an app its founder had built by prompting an AI. I closed the security holes, rebuilt credits and Stripe billing, and helped launch it to paying users. I still maintain it. [Creative Flows](https://hassanaibuilds.com/projects/creative-flow)
 
-## About Me
+**You want agents or MCP inside your product**<br>
+I built a 30-tool MCP server that lets people generate from inside Claude and ChatGPT. I also built Motionwright, where one Claude agent runs the whole app and risky actions wait for the user’s click. [Creative Flows](https://hassanaibuilds.com/projects/creative-flow) · [Motionwright](https://hassanaibuilds.com/projects/motionwright)
 
-I build products and get them in front of real users: mobile, web and AI-agent systems, shipped end to end. 6+ years building production apps, with apps live on the App Store and Play Store. I take MVP builds from idea to release, harden AI-built products (billing, credits, security), build MCP servers and agent integrations, and AI image/video generation pipelines. I reduced build time by 30% and cut redundant code by 40% through structured refactoring.
+**You need an iOS and Android app**<br>
+I delivered Astra Chat, an encrypted messenger, in 4 weeks as solo lead mobile engineer. I was the only React Native engineer on Quran AI, and I led the Nemrah Ahmad LMS through both store launches. [Astra Chat](https://hassanaibuilds.com/projects/astra-chat) · [Quran AI App](https://hassanaibuilds.com/projects/quran-ai) · [Nemrah Ahmad LMS](https://hassanaibuilds.com/projects/nemrah-ahmad-lms)
 
-**Open to:** MVP builds, production hardening for AI-built products, MCP servers and agent integrations. Contact below.
+**You need a desktop app**<br>
+I designed, built and released two open-source Electron apps for macOS and Windows: Kine in 11 days and Motionwright in 4. The code is public, so you can read it before we talk. [Kine](https://hassanaibuilds.com/projects/kine) · [Motionwright](https://hassanaibuilds.com/projects/motionwright)
 
-**Philosophy:** Clean code, thoughtful design, and continuous learning drive everything I do.
+**Payments have to be right**<br>
+I built payment flows supporting $1M+ in transactions at CodeELS, added Stripe and PayPal at Scholar Den, and built a credits ledger on Creative Flows that doesn’t double-charge when a request is retried. [MatesLive & MShop Ecosystem](https://hassanaibuilds.com/projects/mate-ecosystem) · [Creative Flows](https://hassanaibuilds.com/projects/creative-flow)
 
----
+**You’re hiring a senior engineer who can own delivery**<br>
+I’ve worked full-time as a developer since November 2020. At CodeELS I led the team from client calls to production support, mentored mid-level developers and set the standards for our React and Next.js apps. [About me](https://hassanaibuilds.com/about) · [How I think](https://hassanaibuilds.com/how-i-think)
 
-## Professional Journey
+## Selected work
 
-```mermaid
-timeline
-    title Career Timeline
-    2020-2022 : React Developer @ Saldiri
-              : Built responsive UIs with React & React Native
-    2022-2024 : Full Stack Developer @ Scholar Den
-              : Led EdTech platform development
-    2024      : Senior React Developer @ Code Aesthetics
-              : Cross-platform mobile applications
-    2024-2026 : Senior React & React Native Developer @ CodeELS
-              : Scalable web & mobile apps (Remote - UAE)
-    2026 : Senior Mobile Engineer @ AmentoTech
-         : Enterprise-grade React Native apps (Lahore - On-site)
-    2026-Present : Creator & Maintainer @ Kine (open source)
-                 : AI film studio, Creative Flows MCP server (contract)
-```
+### [Creative Flows](https://hassanaibuilds.com/projects/creative-flow)
 
-### Now: Creator & Maintainer @ Kine, open source (Nov 2026 - Present)
-- Open-source desktop AI film studio (macOS and Windows): script to scenes to clips with human-in-the-loop approval
-- Bring your own Claude account and image/video providers, so no paid servers are needed; MIT licensed
-- Site: kine-studio.vercel.app
+*Lead Full-Stack Engineer · Sep 2026 – Present*
 
-### Previous Role: Senior Mobile Engineer @ AmentoTech (Jun 2026 - Oct 2026)
-- Lead end-to-end development of enterprise-grade mobile applications with React Native & Expo
-- Architect scalable, offline-capable solutions using TypeScript, Zustand, and React Query
-- Integrate real-time features including WebSockets and push notifications
-- Work across REST APIs and GraphQL with Firebase / Supabase backend services
-- Establish mobile best practices, CI/CD pipelines, and App Store / Play Store deployment workflows
-- Collaborate cross-functionally with product, design, and backend teams to ship secure, high-performance apps
+A vibe-coded AI platform I secured, rebuilt and helped launch to paying users. It now has a credits ledger that doesn’t double-charge, 13 video models and a 30-tool MCP server for Claude and ChatGPT.
 
-> **Previously @ CodeELS (Sep 2024 - Jun 2026, Remote - UAE):** Led scalable React & Next.js
-> apps, built reliable payment flows handling **$1M+** in transactions, reduced build time by 30%
-> and code redundancy by 40%, and mentored developers to improve delivery workflows.
+`Next.js` `TypeScript` `Firebase` `MCP` `Stripe` `Tailwind CSS` `React Flow` `Sentry`
 
----
+[Case study](https://hassanaibuilds.com/projects/creative-flow) · [Live](https://creativeflows.ai)
 
-## Tech Stack
+### [Kine](https://hassanaibuilds.com/projects/kine)
 
-### **Frontend & Mobile**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Material-UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=mui&logoColor=white)
+*Creator & Lead Engineer · Nov 2026 – Present*
 
-### **State Management & Data Fetching**
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=react&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
-![RTK Query](https://img.shields.io/badge/RTK_Query-593D88?style=for-the-badge&logo=redux&logoColor=white)
+An open-source desktop AI film studio that takes a script to a finished film on one canvas, with your own provider keys and your own Claude Code. I built and shipped it in 11 days.
 
-### **Backend & Database**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+`Electron` `TypeScript` `React` `React Flow` `SQLite` `Zod` `Claude Code` `FFmpeg`
 
-### **Real-time & Specialized**
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
-![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)
-![LiveKit](https://img.shields.io/badge/LiveKit-0066FF?style=for-the-badge)
-![Lexical](https://img.shields.io/badge/Lexical-181818?style=for-the-badge)
+[Case study](https://hassanaibuilds.com/projects/kine) · [Code](https://github.com/hassanaibuilds/kine)
 
-### **Tools & Services**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![RevenueCat](https://img.shields.io/badge/RevenueCat-FF5733?style=for-the-badge)
-![Zego Cloud](https://img.shields.io/badge/Zego_Cloud-0066FF?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+### [Motionwright](https://hassanaibuilds.com/projects/motionwright)
 
----
+*Creator & Lead Engineer · Dec 2026 – Present*
 
-## Featured Projects
+An open-source motion graphics app where one Claude agent makes videos, images, logos, voiceovers and brand kits, rendered on your own computer. I built and shipped it in 4 days.
 
-### 🕌 [Quran AI App (AI-Powered Reading & Prayer Tracking)](https://hassanaibuilds.com/projects/quran-ai)
-**Role: Lead MERN Stack & React Native Developer** | *Aug 2025 - Present*
+`Electron` `TypeScript` `React` `Zod` `Claude Code` `MCP` `HyperFrames` `FFmpeg`
 
-- Architected a cross-platform Quranic platform with a MERN-based backend and a React Native (Expo) app.
-- Built an AI-powered chatbot with streaming responses, plus offline reading and daily streak systems.
-- Implemented offline-first persistence with SQLite and Zustand for a seamless no-network experience.
-- Handled subscriptions with RevenueCat and shipped to the Apple App Store and Google Play Store.
+[Case study](https://hassanaibuilds.com/projects/motionwright) · [Code](https://github.com/hassanaibuilds/Motionwright)
 
-**Tech:** React Native, Expo, TypeScript, Next.js, Node.js, Express.js, Drizzle ORM, Supabase, SQLite
+### [Astra Chat](https://hassanaibuilds.com/projects/astra-chat)
 
----
+*Solo Lead Mobile Engineer · 4 weeks*
 
-### [MatesLive & MShop (Social & E-commerce Ecosystem)](https://hassanaibuilds.com/projects/mate-ecosystem)
-**Role: Lead Frontend Engineer** | *Sep 2024 - Sep 2025*
+An end-to-end encrypted Matrix messenger with voice and video calls, built in React Native for iOS and Android. I was the solo lead mobile engineer and delivered it in 4 weeks.
 
-A complete suite of web portals for social networking and e-commerce.
+`React Native CLI` `TypeScript` `Zustand` `Matrix Protocol` `LiveKit` `SQLite`
 
-**Key Features:**
-- 💰 **$1M+ transactions** processed through integrated payment gateways
-- 🔐 Role-based access control across multiple portals (creators, agencies, merchants, admins)
-- 📊 Real-time dashboards and moderation tooling
-- 💳 Multiple payment integrations (EasyPaisa, JazzCash, Telr, Tap, Epay, Mate Wallet)
-- ⚡ SSR/SSG-optimized performance and SEO
+[Case study](https://hassanaibuilds.com/projects/astra-chat)
 
-**Tech:** Next.js, Redux, TypeScript, TailwindCSS, Firebase, React Query, Zego Cloud
+### [Quran AI App](https://hassanaibuilds.com/projects/quran-ai)
 
----
+*Lead React Native Engineer · Aug 2025 – Present*
 
-### 🔐 [Astra Chat (Decentralized Messaging Platform)](https://hassanaibuilds.com/projects/astra-chat)
-**Role: Solo Lead Engineer** | *4-week delivery*
+A Quran companion app with AI chat, offline reading and prayer tracking. I built the iOS and Android app as the only React Native engineer and shipped it to both stores.
 
-End-to-end encrypted messaging built on the Matrix protocol — with **zero custom backend**.
+`React Native` `Expo` `TypeScript` `Zustand` `Node.js` `Express.js` `Drizzle ORM` `Supabase` `SQLite` `RevenueCat`
 
-**Key Features:**
-- 🔐 Full end-to-end encryption with device verification & key backup
-- 🌐 Decentralized Matrix protocol architecture (via a Rust-based SDK through Turbo Modules)
-- 📹 Voice & video calling powered by LiveKit
-- 🗄️ Secure local storage via OS Keychain
-
-**Tech:** React Native, Matrix Protocol, LiveKit, TypeScript, Zustand, SQLite
-
----
+[Case study](https://hassanaibuilds.com/projects/quran-ai)
 
 ### [Nemrah Ahmad LMS](https://hassanaibuilds.com/projects/nemrah-ahmad-lms)
-**Learning Management System** | *Code Aesthetics (Feb 2024 - Sep 2024)*
 
-A comprehensive, IP-protected LMS with synchronized audio-text reading. [📱 App Store](https://apps.apple.com/pk/app/nemrah-ahmad/id6504430475)
+*Lead Mobile Engineer · Feb 2024 – Sep 2024*
 
-**Key Features:**
-- 📖 Custom Lexical-based book reader with synchronized audio
-- 🍎 Apple In-App Purchases integration
-- 🔔 Firebase push notifications
-- 🔒 Content security with screen-capture prevention
+A reading and audio app for novelist Nemrah Ahmad, with audio synced to the text and screenshots blocked on paid content. I led the build through its App Store release.
 
-**Tech:** React Native, Redux Toolkit, RTK Query, Lexical, Firebase, Next.js, TypeScript
+`React Native` `Redux Toolkit` `RTK Query` `Lexical` `Firebase` `Next.js` `TypeScript`
 
----
+[Case study](https://hassanaibuilds.com/projects/nemrah-ahmad-lms) · [Live](https://apps.apple.com/pk/app/nemrah-ahmad/id6504430475)
 
-### [Scholar Den Platform](https://hassanaibuilds.com/projects/scholarden-ecosystem)
-**EdTech Platform** | *Scholar Den (Mar 2022 - Feb 2024)*
+### [MatesLive & MShop Ecosystem](https://hassanaibuilds.com/projects/mate-ecosystem)
 
-GRE preparation platform with secure international payments and academic resources.
+*Lead Frontend Engineer · Sep 2024 – Sep 2025*
 
-**Tech:** Next.js, Firebase, Stripe, PayPal, TypeScript, Tailwind CSS
+Admin, merchant and creator portals for a social and shopping platform, with payment flows supporting $1M+ in transactions. I led frontend delivery.
 
----
+`React` `Next.js` `TypeScript` `TailwindCSS` `Redux` `Firebase` `Zego Cloud` `React Query`
 
-### 🛠️ [React Mail Builder](https://hassanaibuilds.com/projects/react-mail-builder) · *Open Source*
-**Drag-and-drop email template builder** with clean HTML export and responsive previews.
-[Live Demo](https://react-mail-builder.vercel.app/) · [GitHub](https://github.com/hassanaibuilds/react-mail-builder)
+[Case study](https://hassanaibuilds.com/projects/mate-ecosystem)
 
-**Tech:** React, TypeScript, TailwindCSS
+[All projects](https://hassanaibuilds.com/projects)
 
----
+## Experience
 
-## GitHub Analytics
+| Role | Company | Dates |
+| --- | --- | --- |
+| Senior Mobile Engineer | AmentoTech | 11 Jun 2026 - Present |
+| Senior React & React Native Developer | CodeELS | Sep 2024 - 10 Jun 2026 |
+| Senior React Developer | Code Aesthetics | Feb 2024 - Sep 2024 |
+| Full Stack Developer | Scholar Den | Mar 2022 - Feb 2024 |
+| React Developer | Saldiri PVT LTD | Nov 2020 - Mar 2022 |
 
-<div align="center">
+## Writing
 
-![Hassan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hassanaibuilds&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9)
+- [How I cut my Claude Code agents' token use from 20M to 2.4M per task](https://hassanaibuilds.com/blog/how-i-cut-claude-code-agent-token-use)
+- [The Six-Layer AI Stack Every Engineer Needs to Understand](https://hassanaibuilds.com/blog/the-six-layer-ai-stack-every-engineer-needs-to-understand)
+- [What Is Agentic Coding? A Practitioner's Guide to AI Coding Agents](https://hassanaibuilds.com/blog/what-is-agentic-coding)
+- [Building Software Is Not the Same as Solving a Problem](https://hassanaibuilds.com/blog/building-software-is-not-the-same-as-solving-a-problem)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hassanaibuilds&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
+[All posts](https://hassanaibuilds.com/blog)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hassanaibuilds&theme=react&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=C9D1D9)
+## Get in touch
 
-</div>
-
----
-
-## Education & Certifications
-
-**Bachelor of Science (BS) in Computer Science**  
-Virtual University of Pakistan (2019–2023)
-
-**Web & Mobile Hybrid Application Development**  
-Saylani Mass IT Training (SMIT) — 2019–2020
-
----
-
-## Core Competencies
-
-```javascript
-const hassanSkills = {
-  architecture: ['Scalable Systems', 'Cross-platform Development', 'Offline-First Architecture'],
-  frontend: ['React.js', 'Next.js', 'TypeScript', 'Responsive Design', 'SSR/SSG'],
-  mobile: ['React Native', 'Expo', 'iOS & Android Publishing'],
-  backend: ['Node.js', 'Express.js', 'RESTful APIs', 'GraphQL', 'Database Design'],
-  leadership: ['Team Management', 'Code Reviews', 'Agile Methodology', 'Mentorship'],
-  specialties: [
-    'Payment Gateway Integration',
-    'Real-time Applications',
-    'AI-powered Features',
-    'Performance Optimization',
-    'E2E Encryption',
-    'Offline-First Architecture'
-  ]
-};
-```
-
----
-
-## Let's Connect
-
-I'm always interested in collaborating on innovative projects and discussing new opportunities!
-
-- 💼 **Portfolio:** [hassanaibuilds.com](https://hassanaibuilds.com)
-- 💌 **Email:** [hassanaibuilds@gmail.com](mailto:hassanaibuilds@gmail.com)
-- 💬 **WhatsApp:** [+92 339 3700010](https://wa.me/923393700010)
-- 🔗 **LinkedIn:** [linkedin.com/in/hassanaibuilds](https://linkedin.com/in/hassanaibuilds)
-
----
-
-<div align="center">
-
-### *"Clean code, thoughtful design, and continuous learning drive everything I do."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=hassanaibuilds&color=58A6FF&style=for-the-badge)
-
-**From [hassanaibuilds](https://github.com/hassanaibuilds)**
-
-</div>
+If you’re hiring, send me the role. If you’re building something, tell me what it is and where it’s stuck. Email is fastest: [hassanaibuilds@gmail.com](mailto:hassanaibuilds@gmail.com)
